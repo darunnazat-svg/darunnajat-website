@@ -1,0 +1,1952 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>দারুননাজাত মডেল ইনস্টিটিউট | পূর্ব বক্সনগর, সারুলিয়া, ডেমরা, ঢাকা-১৩৬১</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Hind Siliguri & Noto Sans Bengali -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Hind Siliguri"', '"Noto Sans Bengali"', 'sans-serif'],
+                    },
+                    colors: {
+                        emerald: {
+                            850: '#064e3b',
+                            900: '#043927',
+                            950: '#022c22',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#d97706',
+                            600: '#b45309',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Hind Siliguri', 'Noto Sans Bengali', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* Islamic Geometric Subtle Pattern */
+        .islamic-pattern {
+            background-color: #043927;
+            background-image: radial-gradient(#d97706 0.75px, transparent 0.75px), radial-gradient(#d97706 0.75px, #043927 0.75px);
+            background-size: 30px 30px;
+            background-position: 0 0, 15px 15px;
+        }
+        /* Marquee Animation */
+        @keyframes marquee {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+        .animate-marquee {
+            display: inline-block;
+            white-space: nowrap;
+            animation: marquee 28s linear infinite;
+        }
+        .animate-marquee:hover {
+            animation-play-state: paused;
+        }
+        /* Print Styles for Admission Form & Student Profile */
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #printable-area, #printable-area * {
+                visibility: visible;
+            }
+            #printable-area {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                margin: 0;
+                padding: 15px;
+                box-shadow: none !important;
+                border: 2px solid #043927 !important;
+                background: white !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased flex flex-col min-h-screen">
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+    <!-- Top Contact & Address Bar -->
+    <div class="bg-emerald-950 text-emerald-100 text-xs sm:text-sm py-2 px-4 border-b border-emerald-800 no-print">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-2 text-center sm:text-left">
+                <i class="fa-solid fa-location-dot text-amber-400"></i>
+                <span id="topbar-address">পূর্ব বক্সনগর, সারুলিয়া, ডেমরা, ঢাকা-১৩৬১</span>
+            </div>
+            <div class="flex flex-wrap justify-center items-center gap-4">
+                <a id="topbar-principal-link" href="tel:01627321977" class="hover:text-amber-400 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone-volume text-amber-400"></i>
+                    <span>প্রিন্সিপাল: <strong id="topbar-principal">01627321977</strong></span>
+                </a>
+                <span class="hidden sm:inline text-emerald-700">|</span>
+                <a id="topbar-office-link" href="tel:01627321983" class="hover:text-amber-400 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-headset text-amber-400"></i>
+                    <span>অফিস: <strong id="topbar-office">01627321983</strong></span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-40 border-b-2 border-amber-500 no-print">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-3">
+                <!-- Logo & Institute Name -->
+                <div onclick="switchTab('home')" class="flex items-center gap-3 cursor-pointer group">
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-emerald-800 to-emerald-950 flex items-center justify-center text-amber-400 shadow-lg border-2 border-amber-400 group-hover:scale-105 transition">
+                        <i class="fa-solid fa-mosque text-2xl sm:text-3xl"></i>
+                    </div>
+                    <div>
+                        <h1 id="header-institute-name" class="text-xl sm:text-2xl font-bold text-emerald-950 leading-tight">দারুননাজাত মডেল ইনস্টিটিউট</h1>
+                        <p class="text-xs sm:text-sm text-amber-700 font-medium">আধুনিক ও দ্বীনি শিক্ষার এক অনন্য সমন্বয়</p>
+                    </div>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl bg-emerald-50 text-emerald-900 hover:bg-emerald-100 focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-1.5">
+                    <button onclick="switchTab('home')" data-tab="home" class="nav-btn px-3.5 py-2 rounded-xl text-sm font-semibold transition flex items-center gap-1.5 bg-emerald-900 text-white shadow-sm">
+                        <i class="fa-solid fa-house"></i> হোম ও পরিচিতি
+                    </button>
+                    <button onclick="switchTab('notices')" data-tab="notices" class="nav-btn px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-900 transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-bullhorn"></i> নোটিশ বোর্ড
+                    </button>
+                    <button onclick="switchTab('admission')" data-tab="admission" class="nav-btn px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-900 transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-file-signature"></i> অনলাইন ভর্তি
+                    </button>
+                    <button onclick="switchTab('teachers')" data-tab="teachers" class="nav-btn px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-900 transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-chalkboard-user"></i> শিক্ষক প্যানেল
+                    </button>
+                    <button onclick="switchTab('student')" data-tab="student" class="nav-btn px-3.5 py-2 rounded-xl text-sm font-semibold text-emerald-900 bg-amber-100 hover:bg-amber-200 border border-amber-300 transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-user-graduate"></i> শিক্ষার্থী লগইন
+                    </button>
+                    <button onclick="switchTab('admin')" data-tab="admin" class="nav-btn px-3.5 py-2 rounded-xl text-sm font-semibold text-white bg-slate-800 hover:bg-slate-900 transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-user-shield text-amber-400"></i> অ্যাডমিন
+                    </button>
+                </nav>
+            </div>
+
+            <!-- Mobile Navigation Drawer -->
+            <div id="mobile-menu" class="hidden lg:hidden pb-4 pt-2 border-t border-slate-100 flex flex-col gap-1.5">
+                <button onclick="switchTab('home'); toggleMobileMenu()" data-tab="home" class="nav-btn-mobile w-full text-left px-4 py-2.5 rounded-xl text-sm font-semibold bg-emerald-900 text-white flex items-center gap-2">
+                    <i class="fa-solid fa-house w-5"></i> হোম ও পরিচিতি
+                </button>
+                <button onclick="switchTab('notices'); toggleMobileMenu()" data-tab="notices" class="nav-btn-mobile w-full text-left px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-emerald-50 flex items-center gap-2">
+                    <i class="fa-solid fa-bullhorn w-5"></i> নোটিশ বোর্ড
+                </button>
+                <button onclick="switchTab('admission'); toggleMobileMenu()" data-tab="admission" class="nav-btn-mobile w-full text-left px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-emerald-50 flex items-center gap-2">
+                    <i class="fa-solid fa-file-signature w-5"></i> অনলাইন ভর্তি ও ফরম
+                </button>
+                <button onclick="switchTab('teachers'); toggleMobileMenu()" data-tab="teachers" class="nav-btn-mobile w-full text-left px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-emerald-50 flex items-center gap-2">
+                    <i class="fa-solid fa-chalkboard-user w-5"></i> শিক্ষক প্যানেল
+                </button>
+                <button onclick="switchTab('student'); toggleMobileMenu()" data-tab="student" class="nav-btn-mobile w-full text-left px-4 py-2.5 rounded-xl text-sm font-semibold text-emerald-950 bg-amber-100 flex items-center gap-2">
+                    <i class="fa-solid fa-user-graduate w-5"></i> শিক্ষার্থী লগইন
+                </button>
+                <button onclick="switchTab('admin'); toggleMobileMenu()" data-tab="admin" class="nav-btn-mobile w-full text-left px-4 py-2.5 rounded-xl text-sm font-semibold text-white bg-slate-800 flex items-center gap-2">
+                    <i class="fa-solid fa-user-shield text-amber-400 w-5"></i> অ্যাডমিন প্যানেল
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Latest Notice Ticker Bar -->
+    <div class="bg-amber-50 border-b border-amber-200 py-2 px-4 no-print">
+        <div class="max-w-7xl mx-auto flex items-center gap-3 overflow-hidden">
+            <span class="bg-emerald-900 text-amber-400 text-xs font-bold px-3 py-1 rounded-lg shrink-0 flex items-center gap-1.5 shadow-sm">
+                <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span> সর্বশেষ সংবাদ
+            </span>
+            <div class="overflow-hidden w-full">
+                <p id="scrolling-headline" class="animate-marquee text-sm font-medium text-emerald-950">
+                    আসসালামু আলাইকুম! দারুননাজাত মডেল ইনস্টিটিউটে ২০২৬ শিক্ষাবর্ষে প্লে থেকে নবম শ্রেণি পর্যন্ত ভর্তি চলছে। অনলাইনে আবেদন করতে 'অনলাইন ভর্তি' মেনুতে ক্লিক করুন অথবা অফিস কক্ষে যোগাযোগ করুন।
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="flex-grow">
+
+        <!-- ========================================== -->
+        <!-- 1. HOME & ABOUT SECTION (হোম ও পরিচিতি)    -->
+        <!-- ========================================== -->
+        <section id="section-home" class="tab-section">
+            <!-- Hero Banner -->
+            <div class="islamic-pattern text-white py-12 sm:py-20 px-4 relative overflow-hidden">
+                <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+                    <div class="lg:col-span-7 space-y-5 text-center lg:text-left">
+                        <div class="inline-flex items-center gap-2 bg-emerald-900/90 border border-amber-400/40 text-amber-300 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium">
+                            <i class="fa-solid fa-star-and-crescent"></i> বিসমিল্লাহির রাহমানির রাহিম
+                        </div>
+                        <h2 id="hero-institute-name" class="text-3xl sm:text-5xl font-bold leading-tight text-white">
+                            দারুননাজাত মডেল ইনস্টিটিউট
+                        </h2>
+                        <p class="text-emerald-100 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                            নৈতিকতা, দ্বীনি আদর্শ ও আধুনিক বিজ্ঞানসম্মত শিক্ষার সমন্বয়ে একটি আদর্শ শিক্ষা প্রতিষ্ঠান। আপনার সন্তানের উজ্জ্বল ভবিষ্যৎ ও চরিত্র গঠনে আমরা প্রতিশ্রুতিবদ্ধ।
+                        </p>
+                        <div class="flex flex-wrap justify-center lg:justify-start gap-3 pt-2">
+                            <button onclick="switchTab('admission')" class="px-6 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-emerald-950 font-bold shadow-lg transition flex items-center gap-2">
+                                <i class="fa-solid fa-file-pen"></i> অনলাইন ভর্তি আবেদন
+                            </button>
+                            <button onclick="switchTab('student')" class="px-6 py-3 rounded-xl bg-white hover:bg-emerald-50 text-emerald-950 font-bold shadow-lg transition flex items-center gap-2">
+                                <i class="fa-solid fa-right-to-bracket"></i> শিক্ষার্থী লগইন
+                            </button>
+                            <button onclick="openPrintableFormDirectly()" class="px-5 py-3 rounded-xl bg-emerald-800/80 hover:bg-emerald-800 border border-emerald-600 text-white font-semibold transition flex items-center gap-2">
+                                <i class="fa-solid fa-download"></i> ভর্তি ফরম ডাউনলোড
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Quick Info Card -->
+                    <div class="lg:col-span-5">
+                        <div class="bg-white/95 backdrop-blur text-slate-800 rounded-2xl p-6 shadow-2xl border-t-4 border-amber-500">
+                            <h3 class="text-lg font-bold text-emerald-950 border-b border-slate-200 pb-3 mb-4 flex items-center justify-between">
+                                <span><i class="fa-solid fa-bullhorn text-amber-600 mr-2"></i>সাম্প্রতিক নোটিশ বোর্ড</span>
+                                <button onclick="switchTab('notices')" class="text-xs text-emerald-800 hover:underline font-semibold">সব দেখুন →</button>
+                            </h3>
+                            <div id="home-notices-preview" class="space-y-3">
+                                <!-- Populated via JS -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Highlights / Stats -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-20">
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="bg-white rounded-2xl p-5 shadow-md border border-slate-100 flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-book-quran"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-emerald-950 text-base sm:text-lg">দ্বীনি ও জেনারেল</h4>
+                            <p class="text-xs text-slate-500">সমন্বিত আধুনিক সিলেবাস</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-5 shadow-md border border-slate-100 flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-users-rectangle"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-emerald-950 text-base sm:text-lg">অভিজ্ঞ শিক্ষকমণ্ডলী</h4>
+                            <p class="text-xs text-slate-500">দক্ষ ও যত্নশীল পাঠদান</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-5 shadow-md border border-slate-100 flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-teal-100 text-teal-800 flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-emerald-950 text-base sm:text-lg">ডিজিটাল পোর্টাল</h4>
+                            <p class="text-xs text-slate-500">অনলাইন ফলাফল ও তথ্য</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-5 shadow-md border border-slate-100 flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-emerald-950 text-base sm:text-lg">নিরাপদ ক্যাম্পাস</h4>
+                            <p class="text-xs text-slate-500">শৃঙ্খলাপূর্ণ মনোরম পরিবেশ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- প্রতিষ্ঠান পরিচিতি (About Section) -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    <div class="lg:col-span-7 bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200/80 space-y-4">
+                        <div class="inline-block px-3 py-1 rounded-lg bg-emerald-50 text-emerald-800 text-xs font-bold border border-emerald-200">
+                            প্রতিষ্ঠান পরিচিতি
+                        </div>
+                        <h3 class="text-2xl sm:text-3xl font-bold text-emerald-950">আমাদের লক্ষ্য ও আদর্শ</h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            <strong>দারুননাজাত মডেল ইনস্টিটিউট</strong> ঢাকার ডেমরা থানাধীন পূর্ব বক্সনগর, সারুলিয়া এলাকায় অবস্থিত একটি যুগোপযোগী ও মানসম্মত শিক্ষা প্রতিষ্ঠান। বর্তমান বিশ্বের চ্যালেঞ্জ মোকাবেলায় শিক্ষার্থীদের আধুনিক তথ্যপ্রযুক্তি ও সাধারণ শিক্ষায় দক্ষ করে তোলার পাশাপাশি পবিত্র কুরআন ও সুন্নাহর আলোকে নৈতিক চরিত্র গঠনই আমাদের মূল লক্ষ্য।
+                        </p>
+                        <p class="text-slate-600 leading-relaxed">
+                            প্রতিষ্ঠানের প্রতিটি শ্রেণিকক্ষ সুসজ্জিত এবং শিক্ষার্থীদের মেধা বিকাশে নিয়মিত সাপ্তাহিক ও মাসিক মূল্যায়ন পরীক্ষা, হস্তলিপি চর্চা, ইসলামি সাংস্কৃতিক প্রতিযোগিতা এবং অভিভাবক সমাবেশের আয়োজন করা হয়।
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                            <div class="flex items-start gap-2.5 bg-slate-50 p-3 rounded-xl">
+                                <i class="fa-solid fa-circle-check text-emerald-700 mt-1"></i>
+                                <span class="text-sm font-medium text-slate-700">সহীহ তাজবীদসহ কুরআন শিক্ষা ও নৈতিক অনুশীলন</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 bg-slate-50 p-3 rounded-xl">
+                                <i class="fa-solid fa-circle-check text-emerald-700 mt-1"></i>
+                                <span class="text-sm font-medium text-slate-700">ইংরেজি ও গণিতে বিশেষ নিবিড় তত্ত্বাবধান</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 bg-slate-50 p-3 rounded-xl">
+                                <i class="fa-solid fa-circle-check text-emerald-700 mt-1"></i>
+                                <span class="text-sm font-medium text-slate-700">দুর্বল শিক্ষার্থীদের জন্য বিশেষ কেয়ার ক্লাস</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 bg-slate-50 p-3 rounded-xl">
+                                <i class="fa-solid fa-circle-check text-emerald-700 mt-1"></i>
+                                <span class="text-sm font-medium text-slate-700">ডিজিটাল আইডি কার্ড ও অনলাইন স্টুডেন্ট পোর্টাল</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact & Principal Info Card -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <div class="bg-gradient-to-br from-emerald-900 to-emerald-950 text-white rounded-2xl p-6 sm:p-8 shadow-lg border border-emerald-800">
+                            <h3 class="text-xl font-bold text-amber-400 mb-4 flex items-center gap-2">
+                                <i class="fa-solid fa-address-card"></i> যোগাযোগ ও ঠিকানা
+                            </h3>
+                            <div class="space-y-4 text-sm sm:text-base">
+                                <div class="flex items-start gap-3">
+                                    <div class="w-9 h-9 rounded-lg bg-emerald-800 flex items-center justify-center text-amber-400 shrink-0 mt-0.5">
+                                        <i class="fa-solid fa-school"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-emerald-300 text-xs">প্রতিষ্ঠানের নাম</p>
+                                        <p id="about-institute-name" class="font-bold">দারুননাজাত মডেল ইনস্টিটিউট</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <div class="w-9 h-9 rounded-lg bg-emerald-800 flex items-center justify-center text-amber-400 shrink-0 mt-0.5">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-emerald-300 text-xs">ঠিকানা</p>
+                                        <p id="about-address" class="font-medium">পূর্ব বক্সনগর, সারুলিয়া, ডেমরা, ঢাকা-১৩৬১</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <div class="w-9 h-9 rounded-lg bg-emerald-800 flex items-center justify-center text-amber-400 shrink-0 mt-0.5">
+                                        <i class="fa-solid fa-user-tie"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-emerald-300 text-xs">প্রিন্সিপাল মোবাইল</p>
+                                        <p id="about-principal" class="font-bold text-lg text-amber-300">01627321977</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <div class="w-9 h-9 rounded-lg bg-emerald-800 flex items-center justify-center text-amber-400 shrink-0 mt-0.5">
+                                        <i class="fa-solid fa-phone"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-emerald-300 text-xs">অফিস মোবাইল</p>
+                                        <p id="about-office" class="font-bold text-lg text-amber-300">01627321983</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 2. NOTICE BOARD SECTION (নোটিশ বোর্ড)      -->
+        <!-- ========================================== -->
+        <section id="section-notices" class="tab-section hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-emerald-950 flex items-center gap-2.5">
+                        <i class="fa-solid fa-bullhorn text-amber-600"></i> প্রতিষ্ঠানের নোটিশ বোর্ড
+                    </h2>
+                    <p class="text-slate-600 text-sm mt-1">দারুননাজাত মডেল ইনস্টিটিউটের সকল জরুরি বিজ্ঞপ্তি, রুটিন ও ঘোষণা</p>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <div class="relative">
+                        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3 text-slate-400 text-sm"></i>
+                        <input type="text" id="notice-search" oninput="renderNotices()" placeholder="নোটিশ খুঁজুন..." class="pl-9 pr-4 py-2 rounded-xl border border-slate-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-200 outline-none text-sm w-full sm:w-64 bg-white">
+                    </div>
+                    <select id="notice-category-filter" onchange="renderNotices()" class="px-4 py-2 rounded-xl border border-slate-300 focus:border-emerald-700 outline-none text-sm bg-white font-medium">
+                        <option value="all">সকল ক্যাটাগরি</option>
+                        <option value="ভর্তি সংক্রান্ত">ভর্তি সংক্রান্ত</option>
+                        <option value="পরীক্ষা ও ফলাফল">পরীক্ষা ও ফলাফল</option>
+                        <option value="ছুটি সংক্রান্ত">ছুটি সংক্রান্ত</option>
+                        <option value="সাধারণ বিজ্ঞপ্তি">সাধারণ বিজ্ঞপ্তি</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="notices-list-container" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <!-- Notices rendered via JS -->
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 3. ADMISSION & PRINT FORM (অনলাইন ভর্তি)   -->
+        <!-- ========================================== -->
+        <section id="section-admission" class="tab-section hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            <div class="text-center max-w-2xl mx-auto mb-8 no-print">
+                <h2 class="text-2xl sm:text-3xl font-bold text-emerald-950">ভর্তি তথ্য ও আবেদন প্রক্রিয়া</h2>
+                <p class="text-slate-600 text-sm mt-1">অনলাইনে সরাসরি ভর্তি আবেদন জমা দিন অথবা অফলাইনে জমা দেওয়ার জন্য ভর্তি ফরম ডাউনলোড/প্রিন্ট করুন।</p>
+                
+                <!-- Sub-tabs for Admission -->
+                <div class="inline-flex p-1.5 rounded-2xl bg-slate-200/80 mt-5">
+                    <button id="btn-adm-online" onclick="switchAdmissionMode('online')" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-emerald-900 text-white shadow transition">
+                        <i class="fa-solid fa-laptop-file mr-1.5"></i> অনলাইন ভর্তি আবেদন
+                    </button>
+                    <button id="btn-adm-print" onclick="switchAdmissionMode('print')" class="px-5 py-2.5 rounded-xl text-sm font-bold text-slate-700 hover:text-emerald-950 transition">
+                        <i class="fa-solid fa-print mr-1.5"></i> ভর্তি ফরম ডাউনলোড / প্রিন্ট
+                    </button>
+                </div>
+            </div>
+
+            <!-- TAB A: Online Application Form -->
+            <div id="admission-online-view" class="max-w-4xl mx-auto bg-white rounded-2xl shadow-md border border-slate-200 p-6 sm:p-8 no-print">
+                <div class="border-b border-slate-200 pb-4 mb-6 flex items-center justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold text-emerald-950">অনলাইন ভর্তি আবেদন ফরম (২০২৬ শিক্ষাবর্ষ)</h3>
+                        <p class="text-xs text-slate-500 mt-0.5">সঠিক তথ্য দিয়ে নিচের ফরমটি পূরণ করুন (* চিহ্নিত ঘরগুলো আবশ্যক)</p>
+                    </div>
+                    <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold">ভর্তি চলছে</span>
+                </div>
+
+                <form id="online-admission-form" onsubmit="handleAdmissionSubmit(event)" class="space-y-5">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1">শিক্ষার্থীর নাম (বাংলায়) *</label>
+                            <input type="text" id="adm-name-bn" required placeholder="যেমন: মোঃ আব্দুল্লাহ আল মামুন" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-100 outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1">শিক্ষার্থীর নাম (ইংরেজিতে) *</label>
+                            <input type="text" id="adm-name-en" required placeholder="e.g. Md. Abdullah Al Mamun" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-100 outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1">পিতার নাম *</label>
+                            <input type="text" id="adm-father" required placeholder="পিতার পূর্ণ নাম লিখুন" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-100 outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1">মাতার নাম *</label>
+                            <input type="text" id="adm-mother" required placeholder="মাতার পূর্ণ নাম লিখুন" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-100 outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1">জন্ম তারিখ *</label>
+                            <input type="date" id="adm-dob" required class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-100 outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1">ভর্তিচ্ছু শ্রেণি নির্বাচন করুন *</label>
+                            <select id="adm-class" required class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-100 outline-none bg-white">
+                                <option value="">-- শ্রেণি নির্বাচন করুন --</option>
+                                <option value="প্লে">প্লে শ্রেণি</option>
+                                <option value="নার্সারি">নার্সারি শ্রেণি</option>
+                                <option value="প্রথম শ্রেণি">প্রথম শ্রেণি</option>
+                                <option value="দ্বিতীয় শ্রেণি">দ্বিতীয় শ্রেণি</option>
+                                <option value="তৃতীয় শ্রেণি">তৃতীয় শ্রেণি</option>
+                                <option value="চতুর্থ শ্রেণি">চতুর্থ শ্রেণি</option>
+                                <option value="পঞ্চম শ্রেণি">পঞ্চম শ্রেণি</option>
+                                <option value="ষষ্ঠ শ্রেণি">ষষ্ঠ শ্রেণি</option>
+                                <option value="সপ্তম শ্রেণি">সপ্তম শ্রেণি</option>
+                                <option value="অষ্টম শ্রেণি">অষ্টম শ্রেণি</option>
+                                <option value="নবম শ্রেণি">নবম শ্রেণি</option>
+                                <option value="হিফজ বিভাগ">হিফজ / নাজেরা বিভাগ</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1">অভিভাবকের মোবাইল নম্বর *</label>
+                            <input type="tel" id="adm-phone" required placeholder="01XXXXXXXXX" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-100 outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1">পূর্ববর্তী প্রতিষ্ঠানের নাম (যদি থাকে)</label>
+                            <input type="text" id="adm-prev-school" placeholder="পূর্ববর্তী স্কুল/মাদ্রাসার নাম" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-100 outline-none">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-1">বর্তমান ঠিকানা *</label>
+                        <textarea id="adm-address" rows="2" required placeholder="বাসা/হোল্ডিং, রোড, এলাকা, থানা, জেলা" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-100 outline-none"></textarea>
+                    </div>
+
+                    <div class="pt-2 flex flex-wrap items-center justify-between gap-4">
+                        <p class="text-xs text-slate-500">আবেদন জমা দেওয়ার পর একটি ট্র্যাকিং নম্বর দেওয়া হবে যা দিয়ে অফিসে যোগাযোগ করতে পারবেন।</p>
+                        <button type="submit" class="px-8 py-3 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white font-bold shadow-lg transition flex items-center gap-2">
+                            <i class="fa-solid fa-paper-plane"></i> আবেদন জমা দিন
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Application Receipt Box (Shown after submission) -->
+                <div id="admission-receipt-box" class="hidden mt-8 p-6 rounded-2xl bg-emerald-50 border-2 border-emerald-700">
+                    <div class="flex items-center justify-between border-b border-emerald-200 pb-3 mb-4">
+                        <div class="flex items-center gap-2 text-emerald-900 font-bold text-lg">
+                            <i class="fa-solid fa-circle-check text-2xl text-emerald-600"></i>
+                            <span>ভর্তি আবেদন সফলভাবে গৃহীত হয়েছে!</span>
+                        </div>
+                        <span id="receipt-tracking-id" class="px-3 py-1 rounded-lg bg-emerald-900 text-amber-300 font-mono font-bold text-sm"></span>
+                    </div>
+                    <div id="receipt-details" class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-slate-700 mb-4"></div>
+                    <p class="text-xs text-emerald-800 font-medium">অনুগ্রহ করে ট্র্যাকিং নম্বরটি সংরক্ষণ করুন এবং প্রয়োজনীয় কাগজপত্রসহ প্রতিষ্ঠানের অফিসে যোগাযোগ করুন।</p>
+                </div>
+            </div>
+
+            <!-- TAB B: Printable Blank Admission Form -->
+            <div id="admission-print-view" class="hidden max-w-4xl mx-auto">
+                <div class="flex justify-end mb-4 no-print">
+                    <button onclick="printElement('printable-blank-form')" class="px-6 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-emerald-950 font-bold shadow-md transition flex items-center gap-2">
+                        <i class="fa-solid fa-print"></i> ভর্তি ফরম প্রিন্ট / PDF ডাউনলোড করুন
+                    </button>
+                </div>
+
+                <!-- Printable A4 Form Container -->
+                <div id="printable-blank-form" class="bg-white p-8 sm:p-10 rounded-2xl shadow-lg border-2 border-emerald-900 text-slate-900">
+                    <!-- Form Header -->
+                    <div class="flex flex-col sm:flex-row items-center justify-between border-b-2 border-emerald-900 pb-5 mb-6 gap-4">
+                        <div class="flex items-center gap-4 text-center sm:text-left">
+                            <div class="w-16 h-16 rounded-2xl bg-emerald-900 text-amber-400 flex items-center justify-center text-3xl shrink-0 border-2 border-amber-500">
+                                <i class="fa-solid fa-mosque"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold text-emerald-800">বিসমিল্লাহির রাহমানির রাহিম</p>
+                                <h2 class="text-2xl font-bold text-emerald-950">দারুননাজাত মডেল ইনস্টিটিউট</h2>
+                                <p class="text-xs text-slate-700">পূর্ব বক্সনগর, সারুলিয়া, ডেমরা, ঢাকা-১৩৬১</p>
+                                <p class="text-xs font-semibold text-slate-800 mt-0.5">মোবাইল: 01627321977 (প্রিন্সিপাল), 01627321983 (অফিস)</p>
+                            </div>
+                        </div>
+                        <div class="w-28 h-32 border-2 border-dashed border-slate-400 rounded-lg flex flex-col items-center justify-center text-center p-2 text-xs text-slate-500 shrink-0">
+                            <span>শিক্ষার্থীর</span>
+                            <span>পাসপোর্ট সাইজের</span>
+                            <span>রঙিন ছবি</span>
+                        </div>
+                    </div>
+
+                    <div class="text-center mb-6">
+                        <span class="px-6 py-1.5 rounded-full bg-emerald-900 text-white font-bold text-base inline-block">ভর্তি আবেদন ফরম</span>
+                    </div>
+
+                    <div class="flex justify-between text-sm mb-6 font-medium">
+                        <div>ফরম নং: .................................</div>
+                        <div>ভর্তির তারিখ: ........ / ........ / ২০২৬</div>
+                    </div>
+
+                    <!-- Blank Fields -->
+                    <div class="space-y-4 text-sm">
+                        <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 items-end">
+                            <span class="sm:col-span-4 font-semibold">১. শিক্ষার্থীর নাম (বাংলায়):</span>
+                            <div class="sm:col-span-8 border-b border-dotted border-slate-600 h-6"></div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 items-end">
+                            <span class="sm:col-span-4 font-semibold">২. শিক্ষার্থীর নাম (ইংরেজিতে):</span>
+                            <div class="sm:col-span-8 border-b border-dotted border-slate-600 h-6"></div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 items-end">
+                            <span class="sm:col-span-4 font-semibold">৩. পিতার নাম:</span>
+                            <div class="sm:col-span-8 border-b border-dotted border-slate-600 h-6"></div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 items-end">
+                            <span class="sm:col-span-4 font-semibold">৪. পিতার পেশা ও মোবাইল:</span>
+                            <div class="sm:col-span-8 border-b border-dotted border-slate-600 h-6"></div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 items-end">
+                            <span class="sm:col-span-4 font-semibold">৫. মাতার নাম:</span>
+                            <div class="sm:col-span-8 border-b border-dotted border-slate-600 h-6"></div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="flex items-end gap-2">
+                                <span class="font-semibold shrink-0">৬. জন্ম তারিখ:</span>
+                                <div class="w-full border-b border-dotted border-slate-600 h-6"></div>
+                            </div>
+                            <div class="flex items-end gap-2">
+                                <span class="font-semibold shrink-0">৭. রক্তের গ্রুপ:</span>
+                                <div class="w-full border-b border-dotted border-slate-600 h-6"></div>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="flex items-end gap-2">
+                                <span class="font-semibold shrink-0">৮. ভর্তিচ্ছু শ্রেণি:</span>
+                                <div class="w-full border-b border-dotted border-slate-600 h-6"></div>
+                            </div>
+                            <div class="flex items-end gap-2">
+                                <span class="font-semibold shrink-0">৯. জন্ম নিবন্ধন নং:</span>
+                                <div class="w-full border-b border-dotted border-slate-600 h-6"></div>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 items-end">
+                            <span class="sm:col-span-4 font-semibold">১০. পূর্ববর্তী প্রতিষ্ঠানের নাম:</span>
+                            <div class="sm:col-span-8 border-b border-dotted border-slate-600 h-6"></div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 items-end">
+                            <span class="sm:col-span-4 font-semibold">১১. বর্তমান ঠিকানা:</span>
+                            <div class="sm:col-span-8 border-b border-dotted border-slate-600 h-6"></div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 items-end">
+                            <span class="sm:col-span-4 font-semibold">১২. স্থায়ী ঠিকানা:</span>
+                            <div class="sm:col-span-8 border-b border-dotted border-slate-600 h-6"></div>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 p-3 bg-slate-50 rounded-lg border border-slate-200 text-xs text-slate-700">
+                        <strong>সংযুক্তি:</strong> (ক) শিক্ষার্থীর জন্ম নিবন্ধন সনদের ফটোকপি (খ) পাসপোর্ট সাইজের ২ কপি রঙিন ছবি (গ) পিতা-মাতার জাতীয় পরিচয়পত্রের ফটোকপি (ঘ) পূর্ববর্তী প্রতিষ্ঠানের ছাড়পত্র (প্রযোজ্য ক্ষেত্রে)।
+                    </div>
+
+                    <!-- Signatures -->
+                    <div class="grid grid-cols-3 gap-6 mt-14 pt-4 text-center text-xs font-bold">
+                        <div class="border-t border-slate-700 pt-2">শিক্ষার্থীর স্বাক্ষর</div>
+                        <div class="border-t border-slate-700 pt-2">অভিভাবকের স্বাক্ষর</div>
+                        <div class="border-t border-slate-700 pt-2">প্রিন্সিপালের স্বাক্ষর ও সিল</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 4. TEACHERS PANEL SECTION (শিক্ষক প্যানেল) -->
+        <!-- ========================================== -->
+        <section id="section-teachers" class="tab-section hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-emerald-950 flex items-center gap-2.5">
+                        <i class="fa-solid fa-chalkboard-user text-amber-600"></i> সম্মানিত শিক্ষকমণ্ডলী ও শিক্ষক প্যানেল
+                    </h2>
+                    <p class="text-slate-600 text-sm mt-1">দারুননাজাত মডেল ইনস্টিটিউটের অভিজ্ঞ ও নিবেদিতপ্রাণ শিক্ষকদের তালিকা</p>
+                </div>
+                <button id="toggle-teacher-portal-btn" onclick="toggleTeacherPortalView()" class="px-5 py-2.5 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white text-sm font-bold shadow transition flex items-center gap-2 self-start sm:self-auto">
+                    <i class="fa-solid fa-lock"></i> <span id="teacher-portal-btn-text">শিক্ষক পোর্টাল লগইন</span>
+                </button>
+            </div>
+
+            <!-- Teacher Portal Login / Dashboard Box (Collapsible) -->
+            <div id="teacher-portal-container" class="hidden mb-10 bg-white rounded-2xl shadow-md border-2 border-emerald-800 p-6">
+                <!-- Teacher Login Form -->
+                <div id="teacher-login-box" class="max-w-md mx-auto">
+                    <h3 class="text-xl font-bold text-emerald-950 text-center mb-2">শিক্ষক প্যানেল লগইন</h3>
+                    <div class="bg-amber-50 border border-amber-200 rounded-xl p-3 text-xs text-amber-900 mb-4 text-center">
+                        <strong>ডেমো লগইন তথ্য:</strong> আইডি: <code class="bg-white px-1.5 py-0.5 rounded border">T101</code> | পাসওয়ার্ড: <code class="bg-white px-1.5 py-0.5 rounded border">1234</code>
+                    </div>
+                    <form onsubmit="handleTeacherLogin(event)" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1">শিক্ষক আইডি</label>
+                            <input type="text" id="teacher-login-id" required placeholder="যেমন: T101" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1">পাসওয়ার্ড</label>
+                            <input type="password" id="teacher-login-pass" required placeholder="••••" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 outline-none">
+                        </div>
+                        <button type="submit" class="w-full py-2.5 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white font-bold transition">লগইন করুন</button>
+                    </form>
+                </div>
+
+                <!-- Teacher Logged-In Dashboard -->
+                <div id="teacher-dashboard-box" class="hidden space-y-6">
+                    <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 pb-4">
+                        <div>
+                            <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg">শিক্ষক ড্যাশবোর্ড</span>
+                            <h3 id="logged-teacher-name" class="text-xl font-bold text-emerald-950 mt-1">স্বাগতম, শিক্ষক</h3>
+                        </div>
+                        <button onclick="logoutTeacher()" class="px-4 py-2 rounded-xl bg-red-50 text-red-700 hover:bg-red-100 text-sm font-bold">
+                            <i class="fa-solid fa-right-from-bracket mr-1"></i> লগআউট
+                        </button>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                        <!-- Post Class Notice -->
+                        <div class="lg:col-span-5 bg-slate-50 p-5 rounded-xl border border-slate-200">
+                            <h4 class="font-bold text-emerald-950 mb-3"><i class="fa-solid fa-pen-to-square text-amber-600 mr-1.5"></i> শ্রেণি নোটিশ প্রকাশ করুন</h4>
+                            <form onsubmit="handleTeacherPostNotice(event)" class="space-y-3">
+                                <input type="text" id="t-notice-title" required placeholder="নোটিশের শিরোনাম" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm outline-none bg-white">
+                                <textarea id="t-notice-desc" rows="3" required placeholder="বিস্তারিত লিখুন..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm outline-none bg-white"></textarea>
+                                <button type="submit" class="w-full py-2 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white text-sm font-bold">নোটিশ পোস্ট করুন</button>
+                            </form>
+                        </div>
+
+                        <!-- Quick Student Directory for Teacher -->
+                        <div class="lg:col-span-7 bg-slate-50 p-5 rounded-xl border border-slate-200">
+                            <h4 class="font-bold text-emerald-950 mb-3"><i class="fa-solid fa-users text-emerald-700 mr-1.5"></i> নিবন্ধিত শিক্ষার্থীদের তালিকা</h4>
+                            <div class="overflow-x-auto">
+                                <table class="w-full text-left text-sm bg-white rounded-xl overflow-hidden">
+                                    <thead class="bg-emerald-900 text-white text-xs">
+                                        <tr>
+                                            <th class="p-2.5">আইডি</th>
+                                            <th class="p-2.5">নাম</th>
+                                            <th class="p-2.5">শ্রেণি ও রোল</th>
+                                            <th class="p-2.5">উপস্থিতি</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="teacher-student-list" class="divide-y divide-slate-100"></tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Public Teachers Directory Grid -->
+            <div id="teachers-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Teachers rendered via JS -->
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 5. STUDENT PORTAL (শিক্ষার্থী লগইন ও তথ্য)  -->
+        <!-- ========================================== -->
+        <section id="section-student" class="tab-section hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            <!-- Student Login Card -->
+            <div id="student-login-view" class="max-w-md mx-auto bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden">
+                <div class="bg-emerald-900 text-white p-6 text-center">
+                    <div class="w-16 h-16 rounded-2xl bg-amber-400 text-emerald-950 flex items-center justify-center text-3xl mx-auto mb-3 shadow-md">
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold">শিক্ষার্থী পোর্টাল লগইন</h2>
+                    <p class="text-emerald-200 text-xs mt-1">আপনার ইউজার আইডি ও পাসওয়ার্ড দিয়ে ব্যক্তিগত তথ্য, হাজিরা ও ফলাফল দেখুন</p>
+                </div>
+
+                <div class="p-6 sm:p-8">
+                    <!-- Demo Credentials Helper -->
+                    <div class="bg-amber-50 border border-amber-200 rounded-xl p-3.5 mb-5 text-xs text-slate-700 space-y-1">
+                        <p class="font-bold text-amber-900"><i class="fa-solid fa-circle-info mr-1"></i> পরীক্ষামূলক লগইন আইডি:</p>
+                        <p>• আইডি: <code class="bg-white px-1.5 py-0.5 rounded border font-bold">202601</code> | পাসওয়ার্ড: <code class="bg-white px-1.5 py-0.5 rounded border font-bold">1234</code> (তানভীর আহমেদ)</p>
+                        <p>• আইডি: <code class="bg-white px-1.5 py-0.5 rounded border font-bold">202602</code> | পাসওয়ার্ড: <code class="bg-white px-1.5 py-0.5 rounded border font-bold">1234</code> (ফাতিমা জান্নাত)</p>
+                    </div>
+
+                    <form onsubmit="handleStudentLogin(event)" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1">শিক্ষার্থী ইউজার আইডি</label>
+                            <div class="relative">
+                                <i class="fa-solid fa-id-card absolute left-3.5 top-3.5 text-slate-400"></i>
+                                <input type="text" id="student-id-input" required placeholder="যেমন: 202601" class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-100 outline-none">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1">পাসওয়ার্ড</label>
+                            <div class="relative">
+                                <i class="fa-solid fa-key absolute left-3.5 top-3.5 text-slate-400"></i>
+                                <input type="password" id="student-pass-input" required placeholder="••••" class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-100 outline-none">
+                            </div>
+                        </div>
+                        <button type="submit" class="w-full py-3 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white font-bold shadow-md transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-right-to-bracket"></i> লগইন করুন
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Student Dashboard View (Shown after login) -->
+            <div id="student-dashboard-view" class="hidden space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-4 bg-white p-5 rounded-2xl shadow-sm border border-slate-200 no-print">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-900 text-amber-400 flex items-center justify-center text-xl font-bold">
+                            <i class="fa-solid fa-user-graduate"></i>
+                        </div>
+                        <div>
+                            <h2 id="st-dash-welcome" class="text-xl font-bold text-emerald-950">স্বাগতম</h2>
+                            <p id="st-dash-sub" class="text-xs text-slate-500">শিক্ষার্থী ড্যাশবোর্ড • দারুননাজাত মডেল ইনস্টিটিউট</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2.5">
+                        <button onclick="printElement('printable-student-profile')" class="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-emerald-950 text-sm font-bold shadow-sm transition flex items-center gap-1.5">
+                            <i class="fa-solid fa-print"></i> প্রোফাইল প্রিন্ট
+                        </button>
+                        <button onclick="logoutStudent()" class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white text-sm font-bold shadow-sm transition flex items-center gap-1.5">
+                            <i class="fa-solid fa-power-off"></i> লগআউট
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Printable Student Info & Result Card -->
+                <div id="printable-student-profile" class="space-y-6">
+                    <!-- Top Summary Cards -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div class="bg-white p-5 rounded-2xl shadow-sm border-l-4 border-emerald-700">
+                            <p class="text-xs text-slate-500 font-semibold">উপস্থিতির হার (Attendance)</p>
+                            <p id="st-attendance" class="text-2xl font-bold text-emerald-900 mt-1">৯৫%</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-2xl shadow-sm border-l-4 border-amber-500">
+                            <p class="text-xs text-slate-500 font-semibold">মাসিক বেতন / ফি স্ট্যাটাস</p>
+                            <p id="st-fee-status" class="text-2xl font-bold text-emerald-800 mt-1">পরিশোধিত (Paid)</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-2xl shadow-sm border-l-4 border-teal-600">
+                            <p class="text-xs text-slate-500 font-semibold">সর্বশেষ ফলাফল (GPA)</p>
+                            <p id="st-gpa" class="text-2xl font-bold text-teal-800 mt-1">৫.০০ (A+)</p>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                        <!-- Personal Details -->
+                        <div class="lg:col-span-5 bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+                            <h3 class="text-lg font-bold text-emerald-950 border-b border-slate-100 pb-3 mb-4 flex items-center gap-2">
+                                <i class="fa-solid fa-id-badge text-amber-600"></i> ব্যক্তিগত ও পারিবারিক তথ্য
+                            </h3>
+                            <div id="st-personal-info" class="space-y-3 text-sm">
+                                <!-- Filled via JS -->
+                            </div>
+                        </div>
+
+                        <!-- Exam Results Table -->
+                        <div class="lg:col-span-7 bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+                            <h3 class="text-lg font-bold text-emerald-950 border-b border-slate-100 pb-3 mb-4 flex items-center gap-2">
+                                <i class="fa-solid fa-award text-amber-600"></i> সাময়িক পরীক্ষার ফলাফল বিবরণী
+                            </h3>
+                            <div class="overflow-x-auto">
+                                <table class="w-full text-left text-sm border border-slate-200 rounded-xl overflow-hidden">
+                                    <thead class="bg-emerald-900 text-white">
+                                        <tr>
+                                            <th class="p-3">বিষয়ের নাম</th>
+                                            <th class="p-3 text-center">পূর্ণমান</th>
+                                            <th class="p-3 text-center">প্রাপ্ত নম্বর</th>
+                                            <th class="p-3 text-center">গ্রেড</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="st-results-tbody" class="divide-y divide-slate-200">
+                                        <!-- Filled via JS -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 6. ADMIN PANEL (অ্যাডমিন প্যানেল)          -->
+        <!-- ========================================== -->
+        <section id="section-admin" class="tab-section hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            <!-- Admin Login Box -->
+            <div id="admin-login-view" class="max-w-md mx-auto bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden">
+                <div class="bg-slate-900 text-white p-6 text-center border-b-4 border-amber-500">
+                    <div class="w-16 h-16 rounded-2xl bg-amber-500 text-slate-950 flex items-center justify-center text-3xl mx-auto mb-3 shadow-md">
+                        <i class="fa-solid fa-user-shield"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold">অ্যাডমিন কন্ট্রোল প্যানেল</h2>
+                    <p class="text-slate-300 text-xs mt-1">ওয়েবসাইটের সার্বিক তথ্য, নোটিশ, শিক্ষার্থী ও ভর্তি পরিচালনার জন্য লগইন করুন</p>
+                </div>
+                <div class="p-6 sm:p-8">
+                    <div class="bg-slate-100 border border-slate-200 rounded-xl p-3 mb-5 text-xs text-slate-700 text-center">
+                        <strong>অ্যাডমিন ডেমো তথ্য:</strong> আইডি: <code class="bg-white px-1.5 py-0.5 rounded border font-bold">admin</code> | পাসওয়ার্ড: <code class="bg-white px-1.5 py-0.5 rounded border font-bold">admin123</code>
+                    </div>
+                    <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1">অ্যাডমিন ইউজার আইডি</label>
+                            <input type="text" id="admin-user-input" required placeholder="admin" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1">পাসওয়ার্ড</label>
+                            <input type="password" id="admin-pass-input" required placeholder="••••••••" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 outline-none">
+                        </div>
+                        <button type="submit" class="w-full py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold shadow-md transition">
+                            অ্যাডমিন লগইন
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Admin Dashboard View -->
+            <div id="admin-dashboard-view" class="hidden space-y-6">
+                <!-- Admin Top Header -->
+                <div class="bg-slate-900 text-white p-5 rounded-2xl shadow-md flex flex-wrap items-center justify-between gap-4 border-b-4 border-amber-500">
+                    <div>
+                        <h2 class="text-xl sm:text-2xl font-bold flex items-center gap-2">
+                            <i class="fa-solid fa-gauge-high text-amber-400"></i> অ্যাডমিন ড্যাশবোর্ড
+                        </h2>
+                        <p class="text-slate-300 text-xs mt-0.5">দারুননাজাত মডেল ইনস্টিটিউট - কেন্দ্রীয় নিয়ন্ত্রণ প্যানেল</p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button onclick="resetDemoData()" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-300 text-xs font-semibold border border-slate-700 transition">
+                            <i class="fa-solid fa-rotate-left mr-1"></i> ডিফল্ট ডেটা রিসেট
+                        </button>
+                        <button onclick="logoutAdmin()" class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs sm:text-sm font-bold transition">
+                            <i class="fa-solid fa-right-from-bracket mr-1"></i> লগআউট
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Overview Stats Cards -->
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200">
+                        <p class="text-xs text-slate-500 font-semibold">মোট নিবন্ধিত শিক্ষার্থী</p>
+                        <p id="stat-total-students" class="text-3xl font-bold text-emerald-900 mt-1">0</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200">
+                        <p class="text-xs text-slate-500 font-semibold">মোট শিক্ষক</p>
+                        <p id="stat-total-teachers" class="text-3xl font-bold text-amber-600 mt-1">0</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200">
+                        <p class="text-xs text-slate-500 font-semibold">অনলাইন ভর্তি আবেদন</p>
+                        <p id="stat-total-admissions" class="text-3xl font-bold text-teal-700 mt-1">0</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200">
+                        <p class="text-xs text-slate-500 font-semibold">সক্রিয় নোটিশ</p>
+                        <p id="stat-total-notices" class="text-3xl font-bold text-slate-800 mt-1">0</p>
+                    </div>
+                </div>
+
+                <!-- Admin Navigation Tabs -->
+                <div class="flex flex-wrap gap-2 bg-white p-2 rounded-2xl shadow-sm border border-slate-200">
+                    <button onclick="switchAdminTab('notices')" data-admtab="notices" class="adm-tab-btn px-4 py-2 rounded-xl text-sm font-bold bg-emerald-900 text-white transition">
+                        <i class="fa-solid fa-bullhorn mr-1.5"></i> নোটিশ ম্যানেজমেন্ট
+                    </button>
+                    <button onclick="switchAdminTab('students')" data-admtab="students" class="adm-tab-btn px-4 py-2 rounded-xl text-sm font-bold text-slate-700 hover:bg-slate-100 transition">
+                        <i class="fa-solid fa-user-graduate mr-1.5"></i> শিক্ষার্থী ম্যানেজমেন্ট
+                    </button>
+                    <button onclick="switchAdminTab('admissions')" data-admtab="admissions" class="adm-tab-btn px-4 py-2 rounded-xl text-sm font-bold text-slate-700 hover:bg-slate-100 transition">
+                        <i class="fa-solid fa-file-circle-check mr-1.5"></i> ভর্তি আবেদনসমূহ
+                    </button>
+                    <button onclick="switchAdminTab('teachers')" data-admtab="teachers" class="adm-tab-btn px-4 py-2 rounded-xl text-sm font-bold text-slate-700 hover:bg-slate-100 transition">
+                        <i class="fa-solid fa-chalkboard-user mr-1.5"></i> শিক্ষক ম্যানেজমেন্ট
+                    </button>
+                    <button onclick="switchAdminTab('settings')" data-admtab="settings" class="adm-tab-btn px-4 py-2 rounded-xl text-sm font-bold text-slate-700 hover:bg-slate-100 transition">
+                        <i class="fa-solid fa-gear mr-1.5"></i> প্রতিষ্ঠানের তথ্য আপডেট
+                    </button>
+                </div>
+
+                <!-- ADMIN SUB-TAB 1: Notices Management -->
+                <div id="admin-sub-notices" class="adm-sub-panel grid grid-cols-1 lg:grid-cols-12 gap-6">
+                    <div class="lg:col-span-5 bg-white p-6 rounded-2xl shadow-sm border border-slate-200 h-fit">
+                        <h3 class="text-lg font-bold text-emerald-950 mb-4">নতুন নোটিশ প্রকাশ করুন</h3>
+                        <form onsubmit="handleAdminAddNotice(event)" class="space-y-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">নোটিশের শিরোনাম *</label>
+                                <input type="text" id="adm-notice-title" required placeholder="যেমন: বার্ষিক পরীক্ষার রুটিন প্রকাশ" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm outline-none">
+                            </div>
+                            <div class="grid grid-cols-2 gap-3">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">ক্যাটাগরি</label>
+                                    <select id="adm-notice-cat" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm outline-none bg-white">
+                                        <option value="সাধারণ বিজ্ঞপ্তি">সাধারণ বিজ্ঞপ্তি</option>
+                                        <option value="ভর্তি সংক্রান্ত">ভর্তি সংক্রান্ত</option>
+                                        <option value="পরীক্ষা ও ফলাফল">পরীক্ষা ও ফলাফল</option>
+                                        <option value="ছুটি সংক্রান্ত">ছুটি সংক্রান্ত</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">তারিখ</label>
+                                    <input type="text" id="adm-notice-date" required value="০২ ডিসেম্বর, ২০২৬" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm outline-none">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">নোটিশের বিস্তারিত বিবরণ *</label>
+                                <textarea id="adm-notice-body" rows="4" required placeholder="নোটিশের পূর্ণ বিবরণ লিখুন..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm outline-none"></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-2.5 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white font-bold text-sm transition">
+                                <i class="fa-solid fa-plus mr-1"></i> নোটিশ প্রকাশ করুন
+                            </button>
+                        </form>
+                    </div>
+                    <div class="lg:col-span-7 bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                        <h3 class="text-lg font-bold text-emerald-950 mb-4">প্রকাশিত নোটিশ তালিকা</h3>
+                        <div id="admin-notices-list" class="space-y-3"></div>
+                    </div>
+                </div>
+
+                <!-- ADMIN SUB-TAB 2: Students Management -->
+                <div id="admin-sub-students" class="adm-sub-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-6">
+                    <div class="lg:col-span-5 bg-white p-6 rounded-2xl shadow-sm border border-slate-200 h-fit">
+                        <h3 class="text-lg font-bold text-emerald-950 mb-1">নতুন শিক্ষার্থী যুক্ত করুন</h3>
+                        <p class="text-xs text-slate-500 mb-4">এখানে যুক্ত করা আইডি ও পাসওয়ার্ড দিয়ে শিক্ষার্থী লগইন করতে পারবে।</p>
+                        <form onsubmit="handleAdminAddStudent(event)" class="space-y-3">
+                            <div class="grid grid-cols-2 gap-3">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">ইউজার আইডি *</label>
+                                    <input type="text" id="new-st-id" required placeholder="যেমন: 202603" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">পাসওয়ার্ড *</label>
+                                    <input type="text" id="new-st-pass" required placeholder="যেমন: 1234" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm outline-none">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">শিক্ষার্থীর নাম *</label>
+                                <input type="text" id="new-st-name" required placeholder="পূর্ণ নাম লিখুন" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm outline-none">
+                            </div>
+                            <div class="grid grid-cols-2 gap-3">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">শ্রেণি *</label>
+                                    <input type="text" id="new-st-class" required placeholder="যেমন: ষষ্ঠ শ্রেণি" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">রোল নং *</label>
+                                    <input type="text" id="new-st-roll" required placeholder="যেমন: ০৫" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm outline-none">
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-3">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">পিতার নাম *</label>
+                                    <input type="text" id="new-st-father" required placeholder="পিতার নাম" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">মাতার নাম *</label>
+                                    <input type="text" id="new-st-mother" required placeholder="মাতার নাম" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm outline-none">
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-3">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">মোবাইল নম্বর *</label>
+                                    <input type="text" id="new-st-phone" required placeholder="01XXXXXXXXX" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1">বেতন স্ট্যাটাস</label>
+                                    <select id="new-st-fee" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm outline-none bg-white">
+                                        <option value="পরিশোধিত (Paid)">পরিশোধিত (Paid)</option>
+                                        <option value="বকেয়া (Due)">বকেয়া (Due)</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">ঠিকানা</label>
+                                <input type="text" id="new-st-address" value="সারুলিয়া, ডেমরা, ঢাকা" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm outline-none">
+                            </div>
+                            <button type="submit" class="w-full py-2.5 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white font-bold text-sm transition">
+                                <i class="fa-solid fa-user-plus mr-1"></i> শিক্ষার্থী যুক্ত করুন
+                            </button>
+                        </form>
+                    </div>
+                    <div class="lg:col-span-7 bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                        <h3 class="text-lg font-bold text-emerald-950 mb-4">সকল শিক্ষার্থীর তালিকা</h3>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left text-sm">
+                                <thead class="bg-slate-100 text-slate-700 text-xs">
+                                    <tr>
+                                        <th class="p-3">আইডি / পাস</th>
+                                        <th class="p-3">নাম</th>
+                                        <th class="p-3">শ্রেণি ও রোল</th>
+                                        <th class="p-3">বেতন</th>
+                                        <th class="p-3 text-right">অ্যাকশন</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="admin-students-tbody" class="divide-y divide-slate-100"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ADMIN SUB-TAB 3: Admissions Management -->
+                <div id="admin-sub-admissions" class="adm-sub-panel hidden bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                    <h3 class="text-lg font-bold text-emerald-950 mb-4">অনলাইন ভর্তি আবেদনসমূহ</h3>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left text-sm">
+                            <thead class="bg-emerald-900 text-white text-xs">
+                                <tr>
+                                    <th class="p-3">ট্র্যাকিং আইডি</th>
+                                    <th class="p-3">শিক্ষার্থীর নাম</th>
+                                    <th class="p-3">পিতার নাম</th>
+                                    <th class="p-3">শ্রেণি</th>
+                                    <th class="p-3">মোবাইল</th>
+                                    <th class="p-3">অবস্থা</th>
+                                    <th class="p-3 text-right">সিদ্ধান্ত</th>
+                                </tr>
+                            </thead>
+                            <tbody id="admin-admissions-tbody" class="divide-y divide-slate-200"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- ADMIN SUB-TAB 4: Teachers Management -->
+                <div id="admin-sub-teachers" class="adm-sub-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-6">
+                    <div class="lg:col-span-5 bg-white p-6 rounded-2xl shadow-sm border border-slate-200 h-fit">
+                        <h3 class="text-lg font-bold text-emerald-950 mb-4">নতুন শিক্ষক যোগ করুন</h3>
+                        <form onsubmit="handleAdminAddTeacher(event)" class="space-y-3">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">শিক্ষকের নাম *</label>
+                                <input type="text" id="new-t-name" required placeholder="যেমন: মাওলানা মুফতি সাইফুল ইসলাম" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">পদবি *</label>
+                                <input type="text" id="new-t-designation" required placeholder="যেমন: সিনিয়র শিক্ষক (আরবি ও ইসলাম শিক্ষা)" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">শিক্ষাগত যোগ্যতা *</label>
+                                <input type="text" id="new-t-qual" required placeholder="যেমন: কামিল (হাদিস), এম.এ" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">মোবাইল নম্বর *</label>
+                                <input type="text" id="new-t-phone" required placeholder="01XXXXXXXXX" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm outline-none">
+                            </div>
+                            <button type="submit" class="w-full py-2.5 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white font-bold text-sm transition">
+                                <i class="fa-solid fa-plus mr-1"></i> শিক্ষক যুক্ত করুন
+                            </button>
+                        </form>
+                    </div>
+                    <div class="lg:col-span-7 bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                        <h3 class="text-lg font-bold text-emerald-950 mb-4">বর্তমান শিক্ষকমণ্ডলী</h3>
+                        <div id="admin-teachers-list" class="space-y-3"></div>
+                    </div>
+                </div>
+
+                <!-- ADMIN SUB-TAB 5: Institute Settings -->
+                <div id="admin-sub-settings" class="adm-sub-panel hidden max-w-2xl bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                    <h3 class="text-lg font-bold text-emerald-950 mb-4">প্রতিষ্ঠানের মৌলিক তথ্য আপডেট করুন</h3>
+                    <form onsubmit="handleAdminUpdateSettings(event)" class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">প্রতিষ্ঠানের নাম</label>
+                            <input type="text" id="set-inst-name" required class="w-full px-4 py-2 rounded-xl border border-slate-300 text-sm outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">ঠিকানা</label>
+                            <input type="text" id="set-inst-address" required class="w-full px-4 py-2 rounded-xl border border-slate-300 text-sm outline-none">
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">প্রিন্সিপাল মোবাইল নম্বর</label>
+                                <input type="text" id="set-inst-principal" required class="w-full px-4 py-2 rounded-xl border border-slate-300 text-sm outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 mb-1">অফিস মোবাইল নম্বর</label>
+                                <input type="text" id="set-inst-office" required class="w-full px-4 py-2 rounded-xl border border-slate-300 text-sm outline-none">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">সর্বশেষ সংবাদ (স্ক্রলিং হেডলাইন)</label>
+                            <textarea id="set-inst-headline" rows="2" required class="w-full px-4 py-2 rounded-xl border border-slate-300 text-sm outline-none"></textarea>
+                        </div>
+                        <button type="submit" class="px-6 py-2.5 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white font-bold text-sm transition">
+                            <i class="fa-solid fa-floppy-disk mr-1.5"></i> পরিবর্তন সংরক্ষণ করুন
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Notice Details Modal -->
+    <div id="notice-modal" class="fixed inset-0 bg-black/60 backdrop-blur-xs z-50 hidden items-center justify-center p-4 no-print">
+        <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl border-t-4 border-amber-500 animate-fade-in">
+            <div class="flex items-start justify-between gap-3 border-b border-slate-100 pb-3 mb-4">
+                <div>
+                    <span id="modal-notice-cat" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-900"></span>
+                    <h3 id="modal-notice-title" class="text-xl font-bold text-emerald-950 mt-2"></h3>
+                    <p id="modal-notice-date" class="text-xs text-slate-500 mt-0.5"></p>
+                </div>
+                <button onclick="closeNoticeModal()" class="w-8 h-8 rounded-lg bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <p id="modal-notice-body" class="text-slate-700 text-sm leading-relaxed whitespace-pre-line"></p>
+            <div class="mt-6 text-right">
+                <button onclick="closeNoticeModal()" class="px-5 py-2 rounded-xl bg-emerald-900 text-white text-sm font-bold">বন্ধ করুন</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-emerald-950 text-emerald-100 border-t-4 border-amber-500 mt-12 no-print">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <div class="flex items-center gap-3 mb-3">
+                    <div class="w-10 h-10 rounded-xl bg-amber-500 text-emerald-950 flex items-center justify-center text-xl font-bold">
+                        <i class="fa-solid fa-mosque"></i>
+                    </div>
+                    <h3 id="footer-institute-name" class="text-xl font-bold text-white">দারুননাজাত মডেল ইনস্টিটিউট</h3>
+                </div>
+                <p class="text-xs sm:text-sm text-emerald-200/80 leading-relaxed">
+                    নৈতিকতা, দ্বীনি আদর্শ ও আধুনিক বিজ্ঞানসম্মত শিক্ষার সমন্বয়ে গঠিত একটি আদর্শ বিদ্যাপীঠ।
+                </p>
+            </div>
+            <div>
+                <h4 class="text-base font-bold text-amber-400 mb-3">গুরুত্বপূর্ণ লিংক</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><button onclick="switchTab('home')" class="hover:text-amber-300 transition">• প্রতিষ্ঠান পরিচিতি</button></li>
+                    <li><button onclick="switchTab('notices')" class="hover:text-amber-300 transition">• নোটিশ বোর্ড</button></li>
+                    <li><button onclick="switchTab('admission')" class="hover:text-amber-300 transition">• অনলাইন ভর্তি আবেদন</button></li>
+                    <li><button onclick="switchTab('student')" class="hover:text-amber-300 transition">• শিক্ষার্থী পোর্টাল</button></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-base font-bold text-amber-400 mb-3">যোগাযোগ করুন</h4>
+                <ul class="space-y-2 text-sm text-emerald-100">
+                    <li class="flex items-start gap-2">
+                        <i class="fa-solid fa-location-dot text-amber-400 mt-1"></i>
+                        <span id="footer-address">পূর্ব বক্সনগর, সারুলিয়া, ডেমরা, ঢাকা-১৩৬১</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i class="fa-solid fa-phone text-amber-400"></i>
+                        <span>প্রিন্সিপাল: <strong id="footer-principal">01627321977</strong></span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i class="fa-solid fa-phone text-amber-400"></i>
+                        <span>অফিস: <strong id="footer-office">01627321983</strong></span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="bg-black/30 py-3 px-4 text-center text-xs text-emerald-300/70">
+            © ২০২৬ দারুননাজাত মডেল ইনস্টিটিউট | সর্বস্বত্ব সংরক্ষিত।
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // ==========================================
+        // 1. INITIAL DEFAULT DATA & STORAGE SETUP
+        // ==========================================
+        const STORAGE_KEY = 'darunnajat_institute_data_v1';
+
+        const defaultData = {
+            settings: {
+                name: 'দারুননাজাত মডেল ইনস্টিটিউট',
+                address: 'পূর্ব বক্সনগর, সারুলিয়া, ডেমরা, ঢাকা-১৩৬১',
+                principalPhone: '01627321977',
+                officePhone: '01627321983',
+                headline: 'আসসালামু আলাইকুম! দারুননাজাত মডেল ইনস্টিটিউটে ২০২৬ শিক্ষাবর্ষে প্লে থেকে নবম শ্রেণি পর্যন্ত ভর্তি চলছে। অনলাইনে আবেদন করতে "অনলাইন ভর্তি" মেনুতে ক্লিক করুন অথবা অফিস কক্ষে যোগাযোগ করুন।'
+            },
+            notices: [
+                {
+                    id: 101,
+                    title: '২০২৬ শিক্ষাবর্ষে নতুন শিক্ষার্থী ভর্তি বিজ্ঞপ্তি',
+                    category: 'ভর্তি সংক্রান্ত',
+                    date: '০১ ডিসেম্বর, ২০২৬',
+                    body: 'এতদ্বারা সর্বসাধারণের অবগতির জন্য জানানো যাচ্ছে যে, দারুননাজাত মডেল ইনস্টিটিউটে ২০২৬ শিক্ষাবর্ষে প্লে, নার্সারি, প্রথম থেকে নবম শ্রেণি এবং হিফজ বিভাগে সীমিত আসনে ভর্তি কার্যক্রম শুরু হয়েছে। আগ্রহী অভিভাবকগণ ওয়েবসাইটের "অনলাইন ভর্তি" অপশন থেকে আবেদন করতে পারবেন অথবা সরাসরি অফিস কক্ষ থেকে ভর্তি ফরম সংগ্রহ করতে পারবেন।'
+                },
+                {
+                    id: 102,
+                    title: 'বার্ষিক পরীক্ষার সময়সূচি ও প্রবেশপত্র সংগ্রহ সংক্রান্ত নোটিশ',
+                    category: 'পরীক্ষা ও ফলাফল',
+                    date: '২৫ নভেম্বর, ২০২৬',
+                    body: 'সকল শ্রেণির শিক্ষার্থীদের জানানো যাচ্ছে যে, আগামী ১০ ডিসেম্বর থেকে বার্ষিক পরীক্ষা শুরু হবে। সকল শিক্ষার্থীকে বকেয়া বেতন ও পরীক্ষার ফি পরিশোধ করে অফিস কক্ষ থেকে প্রবেশপত্র সংগ্রহ করার জন্য নির্দেশ দেওয়া হলো।'
+                },
+                {
+                    id: 103,
+                    title: 'পবিত্র ঈদে মিলাদুন্নবী (সা.) উপলক্ষে প্রতিষ্ঠান বন্ধ প্রসঙ্গে',
+                    category: 'ছুটি সংক্রান্ত',
+                    date: '১৫ নভেম্বর, ২০২৬',
+                    body: 'পবিত্র ঈদে মিলাদুন্নবী (সা.) উপলক্ষে আগামীকাল প্রতিষ্ঠানের সকল শ্রেণি কার্যক্রম বন্ধ থাকবে। তবে সকাল ১০টায় প্রতিষ্ঠানের মিলনায়তনে আলোচনা সভা ও দোয়া মাহফিল অনুষ্ঠিত হবে। সকল শিক্ষার্থীকে যথাসময়ে উপস্থিত থাকার আহ্বান জানানো হলো।'
+                }
+            ],
+            teachers: [
+                {
+                    id: 'T101',
+                    pass: '1234',
+                    name: 'মাওলানা মুফতি আব্দুল কাদের',
+                    designation: 'প্রিন্সিপাল',
+                    qualification: 'কামিল (ফিকহ ও হাদিস), এম.এ',
+                    phone: '01627321977'
+                },
+                {
+                    id: 'T102',
+                    pass: '1234',
+                    name: 'মোঃ মাহমুদুল হাসান',
+                    designation: 'সহকারী প্রধান শিক্ষক (গণিত ও বিজ্ঞান)',
+                    qualification: 'বি.এস.সি (অনার্স), এম.এস.সি',
+                    phone: '01627321983'
+                },
+                {
+                    id: 'T103',
+                    pass: '1234',
+                    name: 'হাফেজ মাওলানা ইউসুফ আলী',
+                    designation: 'প্রধান শিক্ষক (হিফজ ও নাজেরা বিভাগ)',
+                    qualification: 'হাফেজুল কুরআন, দাওরায়ে হাদিস',
+                    phone: '01700000001'
+                },
+                {
+                    id: 'T104',
+                    pass: '1234',
+                    name: 'তানজিলা আক্তার',
+                    designation: 'সিনিয়র শিক্ষিকা (ইংরেজি)',
+                    qualification: 'বি.এ (অনার্স), এম.এ (ইংরেজি)',
+                    phone: '01700000002'
+                }
+            ],
+            students: [
+                {
+                    id: '202601',
+                    pass: '1234',
+                    name: 'তানভীর আহমেদ',
+                    className: 'অষ্টম শ্রেণি',
+                    roll: '০১',
+                    father: 'মোঃ রফিকুল ইসলাম',
+                    mother: 'নাসরিন আক্তার',
+                    phone: '01712345678',
+                    bloodGroup: 'O+',
+                    address: 'পূর্ব বক্সনগর, সারুলিয়া, ডেমরা, ঢাকা',
+                    attendance: '৯৬%',
+                    feeStatus: 'পরিশোধিত (Paid)',
+                    gpa: '৫.০০ (A+)',
+                    results: [
+                        { subject: 'কুরআন মাজীদ ও তাজবীদ', full: 100, marks: 94, grade: 'A+' },
+                        { subject: 'বাংলা', full: 100, marks: 86, grade: 'A+' },
+                        { subject: 'ইংরেজি', full: 100, marks: 84, grade: 'A+' },
+                        { subject: 'সাধারণ গণিত', full: 100, marks: 92, grade: 'A+' },
+                        { subject: 'সাধারণ বিজ্ঞান', full: 100, marks: 88, grade: 'A+' }
+                    ]
+                },
+                {
+                    id: '202602',
+                    pass: '1234',
+                    name: 'ফাতিমা জান্নাত',
+                    className: 'সপ্তম শ্রেণি',
+                    roll: '০২',
+                    father: 'মাওলানা আবুল কালাম',
+                    mother: 'সালমা বেগম',
+                    phone: '01812345678',
+                    bloodGroup: 'A+',
+                    address: 'সারুলিয়া বাজার, ডেমরা, ঢাকা',
+                    attendance: '৯৪%',
+                    feeStatus: 'পরিশোধিত (Paid)',
+                    gpa: '৪.৯০ (A+)',
+                    results: [
+                        { subject: 'কুরআন মাজীদ ও তাজবীদ', full: 100, marks: 96, grade: 'A+' },
+                        { subject: 'বাংলা', full: 100, marks: 85, grade: 'A+' },
+                        { subject: 'ইংরেজি', full: 100, marks: 79, grade: 'A' },
+                        { subject: 'সাধারণ গণিত', full: 100, marks: 88, grade: 'A+' },
+                        { subject: 'ইসলাম ও নৈতিক শিক্ষা', full: 100, marks: 95, grade: 'A+' }
+                    ]
+                }
+            ],
+            admissions: [
+                {
+                    trackingId: 'DMI-2026-101',
+                    nameBn: 'মোঃ সাইফুল ইসলাম',
+                    nameEn: 'Md. Saiful Islam',
+                    father: 'মোঃ জহিরুল ইসলাম',
+                    mother: 'রোকসানা বেগম',
+                    dob: '2015-05-12',
+                    className: 'পঞ্চম শ্রেণি',
+                    phone: '01911223344',
+                    prevSchool: 'বক্সনগর সরকারি প্রাথমিক বিদ্যালয়',
+                    address: 'পূর্ব বক্সনগর, ডেমরা, ঢাকা',
+                    status: 'অপেক্ষমাণ (Pending)'
+                }
+            ]
+        };
+
+        // Load or Initialize App State
+        let appData = JSON.parse(localStorage.getItem(STORAGE_KEY));
+        if (!appData) {
+            appData = JSON.parse(JSON.stringify(defaultData));
+            saveData();
+        }
+
+        let currentStudent = null;
+        let currentTeacher = null;
+        let isAdminLoggedIn = false;
+
+        function saveData() {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(appData));
+            refreshAllUI();
+        }
+
+        // ==========================================
+        // 2. TOAST NOTIFICATION SYSTEM (No alert())
+        // ==========================================
+        function showToast(message, type = 'success') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            const bgColor = type === 'success' ? 'bg-emerald-900 border-amber-400 text-white' : 'bg-red-700 border-red-300 text-white';
+            const icon = type === 'success' ? 'fa-circle-check text-amber-400' : 'fa-circle-exclamation text-white';
+
+            toast.className = `${bgColor} border-l-4 px-4 py-3 rounded-xl shadow-xl flex items-center gap-3 text-sm font-medium pointer-events-auto transition-all duration-300 transform translate-y-2 opacity-0`;
+            toast.innerHTML = `
+                <i class="fa-solid ${icon} text-lg shrink-0"></i>
+                <span class="flex-grow">${message}</span>
+            `;
+            container.appendChild(toast);
+
+            requestAnimationFrame(() => {
+                toast.classList.remove('translate-y-2', 'opacity-0');
+            });
+
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-2');
+                setTimeout(() => toast.remove(), 300);
+            }, 3500);
+        }
+
+        // ==========================================
+        // 3. NAVIGATION & TAB SWITCHING
+        // ==========================================
+        function switchTab(tabName) {
+            // Hide all sections
+            document.querySelectorAll('.tab-section').forEach(sec => sec.classList.add('hidden'));
+            const target = document.getElementById(`section-${tabName}`);
+            if (target) target.classList.remove('hidden');
+
+            // Update desktop nav active styles
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                if (btn.dataset.tab === tabName) {
+                    btn.classList.remove('text-slate-700', 'hover:bg-emerald-50');
+                    if (tabName !== 'student' && tabName !== 'admin') {
+                        btn.classList.add('bg-emerald-900', 'text-white', 'shadow-sm');
+                    }
+                } else if (btn.dataset.tab !== 'student' && btn.dataset.tab !== 'admin') {
+                    btn.classList.remove('bg-emerald-900', 'text-white', 'shadow-sm');
+                    btn.classList.add('text-slate-700', 'hover:bg-emerald-50');
+                }
+            });
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // ==========================================
+        // 4. UI RENDERING FUNCTIONS
+        // ==========================================
+        function refreshAllUI() {
+            applyInstituteSettings();
+            renderHomeNoticesPreview();
+            renderNotices();
+            renderTeachers();
+            if (isAdminLoggedIn) renderAdminDashboard();
+            if (currentTeacher) renderTeacherStudentList();
+        }
+
+        function applyInstituteSettings() {
+            const s = appData.settings;
+            document.getElementById('topbar-address').textContent = s.address;
+            document.getElementById('topbar-principal').textContent = s.principalPhone;
+            document.getElementById('topbar-principal-link').href = `tel:${s.principalPhone}`;
+            document.getElementById('topbar-office').textContent = s.officePhone;
+            document.getElementById('topbar-office-link').href = `tel:${s.officePhone}`;
+
+            document.getElementById('header-institute-name').textContent = s.name;
+            document.getElementById('hero-institute-name').textContent = s.name;
+            document.getElementById('about-institute-name').textContent = s.name;
+            document.getElementById('about-address').textContent = s.address;
+            document.getElementById('about-principal').textContent = s.principalPhone;
+            document.getElementById('about-office').textContent = s.officePhone;
+
+            document.getElementById('footer-institute-name').textContent = s.name;
+            document.getElementById('footer-address').textContent = s.address;
+            document.getElementById('footer-principal').textContent = s.principalPhone;
+            document.getElementById('footer-office').textContent = s.officePhone;
+
+            document.getElementById('scrolling-headline').textContent = s.headline;
+
+            // Populate Admin Settings Inputs
+            document.getElementById('set-inst-name').value = s.name;
+            document.getElementById('set-inst-address').value = s.address;
+            document.getElementById('set-inst-principal').value = s.principalPhone;
+            document.getElementById('set-inst-office').value = s.officePhone;
+            document.getElementById('set-inst-headline').value = s.headline;
+        }
+
+        function renderHomeNoticesPreview() {
+            const container = document.getElementById('home-notices-preview');
+            const latest = appData.notices.slice(0, 3);
+            if (latest.length === 0) {
+                container.innerHTML = `<p class="text-sm text-slate-500">কোনো নোটিশ পাওয়া যায়নি।</p>`;
+                return;
+            }
+            container.innerHTML = latest.map(n => `
+                <div onclick="openNoticeModal(${n.id})" class="p-3 rounded-xl bg-slate-50 hover:bg-emerald-50 border border-slate-200/80 cursor-pointer transition group">
+                    <div class="flex items-center justify-between text-xs text-slate-500 mb-1">
+                        <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">${n.category}</span>
+                        <span><i class="fa-regular fa-calendar mr-1"></i>${n.date}</span>
+                    </div>
+                    <h4 class="font-bold text-sm text-slate-800 group-hover:text-emerald-900 line-clamp-1">${n.title}</h4>
+                </div>
+            `).join('');
+        }
+
+        function renderNotices() {
+            const container = document.getElementById('notices-list-container');
+            const search = (document.getElementById('notice-search').value || '').toLowerCase();
+            const catFilter = document.getElementById('notice-category-filter').value;
+
+            const filtered = appData.notices.filter(n => {
+                const matchesSearch = n.title.toLowerCase().includes(search) || n.body.toLowerCase().includes(search);
+                const matchesCat = catFilter === 'all' || n.category === catFilter;
+                return matchesSearch && matchesCat;
+            });
+
+            if (filtered.length === 0) {
+                container.innerHTML = `<div class="col-span-full bg-white p-8 rounded-2xl text-center text-slate-500 border border-slate-200">কোনো নোটিশ খুঁজে পাওয়া যায়নি।</div>`;
+                return;
+            }
+
+            container.innerHTML = filtered.map(n => `
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:border-emerald-600 transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-900 border border-emerald-200 text-xs font-bold">${n.category}</span>
+                            <span class="text-xs text-slate-500"><i class="fa-regular fa-calendar-days mr-1 text-amber-600"></i>${n.date}</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-emerald-950 mb-2">${n.title}</h3>
+                        <p class="text-sm text-slate-600 line-clamp-3 leading-relaxed">${n.body}</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 flex justify-end">
+                        <button onclick="openNoticeModal(${n.id})" class="text-sm font-bold text-emerald-800 hover:text-amber-600 flex items-center gap-1">
+                            বিস্তারিত পড়ুন <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function openNoticeModal(id) {
+            const notice = appData.notices.find(n => n.id === id);
+            if (!notice) return;
+            document.getElementById('modal-notice-cat').textContent = notice.category;
+            document.getElementById('modal-notice-title').textContent = notice.title;
+            document.getElementById('modal-notice-date').textContent = `প্রকাশের তারিখ: ${notice.date}`;
+            document.getElementById('modal-notice-body').textContent = notice.body;
+            const modal = document.getElementById('notice-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeNoticeModal() {
+            const modal = document.getElementById('notice-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function renderTeachers() {
+            const grid = document.getElementById('teachers-grid');
+            grid.innerHTML = appData.teachers.map(t => `
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition flex items-start gap-4">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-800 to-emerald-950 text-amber-400 flex items-center justify-center text-2xl shrink-0 border border-amber-400/50">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+                    <div class="space-y-1">
+                        <h3 class="text-lg font-bold text-emerald-950">${t.name}</h3>
+                        <p class="text-xs font-bold text-amber-700 bg-amber-50 px-2.5 py-0.5 rounded-md inline-block">${t.designation}</p>
+                        <p class="text-xs text-slate-600 pt-1"><i class="fa-solid fa-graduation-cap text-emerald-700 mr-1"></i> ${t.qualification}</p>
+                        <p class="text-xs text-slate-600"><i class="fa-solid fa-phone text-emerald-700 mr-1"></i> ${t.phone}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // ==========================================
+        // 5. ADMISSION & PRINT FUNCTIONS
+        // ==========================================
+        function switchAdmissionMode(mode) {
+            const onlineView = document.getElementById('admission-online-view');
+            const printView = document.getElementById('admission-print-view');
+            const btnOnline = document.getElementById('btn-adm-online');
+            const btnPrint = document.getElementById('btn-adm-print');
+
+            if (mode === 'online') {
+                onlineView.classList.remove('hidden');
+                printView.classList.add('hidden');
+                btnOnline.className = 'px-5 py-2.5 rounded-xl text-sm font-bold bg-emerald-900 text-white shadow transition';
+                btnPrint.className = 'px-5 py-2.5 rounded-xl text-sm font-bold text-slate-700 hover:text-emerald-950 transition';
+            } else {
+                onlineView.classList.add('hidden');
+                printView.classList.remove('hidden');
+                btnPrint.className = 'px-5 py-2.5 rounded-xl text-sm font-bold bg-emerald-900 text-white shadow transition';
+                btnOnline.className = 'px-5 py-2.5 rounded-xl text-sm font-bold text-slate-700 hover:text-emerald-950 transition';
+            }
+        }
+
+        function openPrintableFormDirectly() {
+            switchTab('admission');
+            switchAdmissionMode('print');
+        }
+
+        function handleAdmissionSubmit(e) {
+            e.preventDefault();
+            const trackingId = 'DMI-2026-' + Math.floor(100 + Math.random() * 900);
+            const newApp = {
+                trackingId: trackingId,
+                nameBn: document.getElementById('adm-name-bn').value.trim(),
+                nameEn: document.getElementById('adm-name-en').value.trim(),
+                father: document.getElementById('adm-father').value.trim(),
+                mother: document.getElementById('adm-mother').value.trim(),
+                dob: document.getElementById('adm-dob').value,
+                className: document.getElementById('adm-class').value,
+                phone: document.getElementById('adm-phone').value.trim(),
+                prevSchool: document.getElementById('adm-prev-school').value.trim() || 'প্রযোজ্য নয়',
+                address: document.getElementById('adm-address').value.trim(),
+                status: 'অপেক্ষমাণ (Pending)'
+            };
+
+            appData.admissions.unshift(newApp);
+            saveData();
+
+            document.getElementById('receipt-tracking-id').textContent = `ট্র্যাকিং নং: ${trackingId}`;
+            document.getElementById('receipt-details').innerHTML = `
+                <p><strong>শিক্ষার্থীর নাম:</strong> ${newApp.nameBn} (${newApp.nameEn})</p>
+                <p><strong>ভর্তিচ্ছু শ্রেণি:</strong> ${newApp.className}</p>
+                <p><strong>পিতার নাম:</strong> ${newApp.father}</p>
+                <p><strong>মোবাইল নম্বর:</strong> ${newApp.phone}</p>
+            `;
+            document.getElementById('admission-receipt-box').classList.remove('hidden');
+            e.target.reset();
+            showToast('আপনার অনলাইন ভর্তি আবেদন সফলভাবে জমা হয়েছে!');
+        }
+
+        function printElement(elementId) {
+            // Temporarily assign id="printable-area" to target container for clean print
+            const prev = document.getElementById('printable-area');
+            if (prev) prev.removeAttribute('id');
+
+            const target = document.getElementById(elementId);
+            if (!target) return;
+
+            const originalId = target.id;
+            target.id = 'printable-area';
+            window.print();
+            target.id = originalId;
+        }
+
+        // ==========================================
+        // 6. TEACHER PORTAL LOGIC
+        // ==========================================
+        function toggleTeacherPortalView() {
+            const box = document.getElementById('teacher-portal-container');
+            box.classList.toggle('hidden');
+        }
+
+        function handleTeacherLogin(e) {
+            e.preventDefault();
+            const id = document.getElementById('teacher-login-id').value.trim();
+            const pass = document.getElementById('teacher-login-pass').value.trim();
+
+            const teacher = appData.teachers.find(t => t.id === id && t.pass === pass);
+            if (!teacher) {
+                showToast('ভুল শিক্ষক আইডি অথবা পাসওয়ার্ড!', 'error');
+                return;
+            }
+            currentTeacher = teacher;
+            document.getElementById('teacher-login-box').classList.add('hidden');
+            document.getElementById('teacher-dashboard-box').classList.remove('hidden');
+            document.getElementById('logged-teacher-name').textContent = `স্বাগতম, ${teacher.name} (${teacher.designation})`;
+            document.getElementById('teacher-portal-btn-text').textContent = 'শিক্ষক ড্যাশবোর্ড';
+            renderTeacherStudentList();
+            showToast('শিক্ষক প্যানেলে সফলভাবে লগইন হয়েছে!');
+        }
+
+        function logoutTeacher() {
+            currentTeacher = null;
+            document.getElementById('teacher-login-box').classList.remove('hidden');
+            document.getElementById('teacher-dashboard-box').classList.add('hidden');
+            document.getElementById('teacher-portal-btn-text').textContent = 'শিক্ষক পোর্টাল লগইন';
+            showToast('লগআউট সম্পন্ন হয়েছে।');
+        }
+
+        function renderTeacherStudentList() {
+            const tbody = document.getElementById('teacher-student-list');
+            tbody.innerHTML = appData.students.map(s => `
+                <tr>
+                    <td class="p-2.5 font-mono font-bold text-emerald-900">${s.id}</td>
+                    <td class="p-2.5 font-semibold">${s.name}</td>
+                    <td class="p-2.5">${s.className} (রোল: ${s.roll})</td>
+                    <td class="p-2.5"><span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 text-xs font-bold">${s.attendance || '৯৫%'}</span></td>
+                </tr>
+            `).join('');
+        }
+
+        function handleTeacherPostNotice(e) {
+            e.preventDefault();
+            const title = document.getElementById('t-notice-title').value.trim();
+            const body = document.getElementById('t-notice-desc').value.trim();
+            appData.notices.unshift({
+                id: Date.now(),
+                title: title,
+                category: 'সাধারণ বিজ্ঞপ্তি',
+                date: 'আজ',
+                body: `${body}\n\n— প্রচারে: ${currentTeacher ? currentTeacher.name : 'শিক্ষক প্যানেল'}`
+            });
+            saveData();
+            e.target.reset();
+            showToast('শ্রেণি নোটিশ প্রকাশিত হয়েছে!');
+        }
+
+        // ==========================================
+        // 7. STUDENT PORTAL LOGIN & DASHBOARD
+        // ==========================================
+        function handleStudentLogin(e) {
+            e.preventDefault();
+            const id = document.getElementById('student-id-input').value.trim();
+            const pass = document.getElementById('student-pass-input').value.trim();
+
+            const student = appData.students.find(s => s.id === id && s.pass === pass);
+            if (!student) {
+                showToast('দুঃখিত! ইউজার আইডি বা পাসওয়ার্ড সঠিক নয়।', 'error');
+                return;
+            }
+
+            currentStudent = student;
+            renderStudentDashboard();
+            document.getElementById('student-login-view').classList.add('hidden');
+            document.getElementById('student-dashboard-view').classList.remove('hidden');
+            showToast(`স্বাগতম ${student.name}! সফলভাবে লগইন হয়েছে।`);
+        }
+
+        function renderStudentDashboard() {
+            const s = currentStudent;
+            if (!s) return;
+
+            document.getElementById('st-dash-welcome').textContent = `আসসালামু আলাইকুম, ${s.name}`;
+            document.getElementById('st-dash-sub').textContent = `আইডি: ${s.id} | শ্রেণি: ${s.className} | রোল: ${s.roll}`;
+            document.getElementById('st-attendance').textContent = s.attendance || '৯৫%';
+            document.getElementById('st-fee-status').textContent = s.feeStatus || 'পরিশোধিত (Paid)';
+            document.getElementById('st-gpa').textContent = s.gpa || '৫.০০ (A+)';
+
+            document.getElementById('st-personal-info').innerHTML = `
+                <div class="flex justify-between py-2 border-b border-slate-100"><span class="text-slate-500">শিক্ষার্থীর নাম:</span><span class="font-bold text-slate-800">${s.name}</span></div>
+                <div class="flex justify-between py-2 border-b border-slate-100"><span class="text-slate-500">ইউজার আইডি:</span><span class="font-mono font-bold text-emerald-900">${s.id}</span></div>
+                <div class="flex justify-between py-2 border-b border-slate-100"><span class="text-slate-500">শ্রেণি ও রোল:</span><span class="font-semibold">${s.className} (রোল: ${s.roll})</span></div>
+                <div class="flex justify-between py-2 border-b border-slate-100"><span class="text-slate-500">পিতার নাম:</span><span class="font-semibold">${s.father}</span></div>
+                <div class="flex justify-between py-2 border-b border-slate-100"><span class="text-slate-500">মাতার নাম:</span><span class="font-semibold">${s.mother}</span></div>
+                <div class="flex justify-between py-2 border-b border-slate-100"><span class="text-slate-500">মোবাইল নম্বর:</span><span class="font-semibold">${s.phone}</span></div>
+                <div class="flex justify-between py-2 border-b border-slate-100"><span class="text-slate-500">রক্তের গ্রুপ:</span><span class="font-bold text-red-600">${s.bloodGroup || 'B+'}</span></div>
+                <div class="flex justify-between py-2"><span class="text-slate-500">ঠিকানা:</span><span class="font-medium text-right">${s.address}</span></div>
+            `;
+
+            const results = s.results || [
+                { subject: 'কুরআন মাজীদ ও তাজবীদ', full: 100, marks: 90, grade: 'A+' },
+                { subject: 'বাংলা', full: 100, marks: 85, grade: 'A+' },
+                { subject: 'ইংরেজি', full: 100, marks: 82, grade: 'A+' },
+                { subject: 'গণিত', full: 100, marks: 88, grade: 'A+' }
+            ];
+
+            document.getElementById('st-results-tbody').innerHTML = results.map(r => `
+                <tr>
+                    <td class="p-3 font-medium">${r.subject}</td>
+                    <td class="p-3 text-center">${r.full}</td>
+                    <td class="p-3 text-center font-bold text-emerald-900">${r.marks}</td>
+                    <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-bold text-xs">${r.grade}</span></td>
+                </tr>
+            `).join('');
+        }
+
+        function logoutStudent() {
+            currentStudent = null;
+            document.getElementById('student-login-view').classList.remove('hidden');
+            document.getElementById('student-dashboard-view').classList.add('hidden');
+            document.getElementById('student-id-input').value = '';
+            document.getElementById('student-pass-input').value = '';
+            showToast('শিক্ষার্থী পোর্টাল থেকে লগআউট সম্পন্ন হয়েছে।');
+        }
+
+        // ==========================================
+        // 8. ADMIN PANEL LOGIC
+        // ==========================================
+        function handleAdminLogin(e) {
+            e.preventDefault();
+            const user = document.getElementById('admin-user-input').value.trim();
+            const pass = document.getElementById('admin-pass-input').value.trim();
+
+            if (user === 'admin' && pass === 'admin123') {
+                isAdminLoggedIn = true;
+                document.getElementById('admin-login-view').classList.add('hidden');
+                document.getElementById('admin-dashboard-view').classList.remove('hidden');
+                renderAdminDashboard();
+                showToast('অ্যাডমিন প্যানেলে স্বাগতম!');
+            } else {
+                showToast('অ্যাডমিন আইডি বা পাসওয়ার্ড ভুল হয়েছে!', 'error');
+            }
+        }
+
+        function logoutAdmin() {
+            isAdminLoggedIn = false;
+            document.getElementById('admin-login-view').classList.remove('hidden');
+            document.getElementById('admin-dashboard-view').classList.add('hidden');
+            document.getElementById('admin-user-input').value = '';
+            document.getElementById('admin-pass-input').value = '';
+            showToast('অ্যাডমিন লগআউট সম্পন্ন হয়েছে।');
+        }
+
+        function switchAdminTab(subTab) {
+            document.querySelectorAll('.adm-sub-panel').forEach(p => p.classList.add('hidden'));
+            document.getElementById(`admin-sub-${subTab}`).classList.remove('hidden');
+
+            document.querySelectorAll('.adm-tab-btn').forEach(btn => {
+                if (btn.dataset.admtab === subTab) {
+                    btn.className = 'adm-tab-btn px-4 py-2 rounded-xl text-sm font-bold bg-emerald-900 text-white transition';
+                } else {
+                    btn.className = 'adm-tab-btn px-4 py-2 rounded-xl text-sm font-bold text-slate-700 hover:bg-slate-100 transition';
+                }
+            });
+        }
+
+        function renderAdminDashboard() {
+            // Update stats
+            document.getElementById('stat-total-students').textContent = appData.students.length;
+            document.getElementById('stat-total-teachers').textContent = appData.teachers.length;
+            document.getElementById('stat-total-admissions').textContent = appData.admissions.length;
+            document.getElementById('stat-total-notices').textContent = appData.notices.length;
+
+            // Render Admin Notices List
+            document.getElementById('admin-notices-list').innerHTML = appData.notices.map(n => `
+                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-start justify-between gap-3">
+                    <div>
+                        <span class="text-xs font-bold text-emerald-800">${n.category} • ${n.date}</span>
+                        <h4 class="font-bold text-sm text-slate-900">${n.title}</h4>
+                    </div>
+                    <button onclick="deleteNotice(${n.id})" class="px-2.5 py-1.5 rounded-lg bg-red-50 text-red-600 hover:bg-red-100 text-xs font-bold shrink-0">
+                        <i class="fa-solid fa-trash"></i> মুছুন
+                    </button>
+                </div>
+            `).join('');
+
+            // Render Admin Students Table
+            document.getElementById('admin-students-tbody').innerHTML = appData.students.map(s => `
+                <tr>
+                    <td class="p-3 font-mono text-xs"><strong>${s.id}</strong><br><span class="text-slate-400">Pass: ${s.pass}</span></td>
+                    <td class="p-3 font-semibold">${s.name}</td>
+                    <td class="p-3 text-xs">${s.className}<br>রোল: ${s.roll}</td>
+                    <td class="p-3 text-xs"><span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 font-bold">${s.feeStatus}</span></td>
+                    <td class="p-3 text-right">
+                        <button onclick="deleteStudent('${s.id}')" class="px-2.5 py-1 rounded-lg bg-red-50 text-red-600 hover:bg-red-100 text-xs font-bold">
+                            <i class="fa-solid fa-trash"></i>
+                        </button>
+                    </td>
+                </tr>
+            `).join('');
+
+            // Render Admin Admissions Table
+            const admTbody = document.getElementById('admin-admissions-tbody');
+            if (appData.admissions.length === 0) {
+                admTbody.innerHTML = `<tr><td colspan="7" class="p-4 text-center text-slate-500">কোনো ভর্তি আবেদন নেই।</td></tr>`;
+            } else {
+                admTbody.innerHTML = appData.admissions.map((a, idx) => `
+                    <tr>
+                        <td class="p-3 font-mono text-xs font-bold text-emerald-900">${a.trackingId}</td>
+                        <td class="p-3 font-semibold">${a.nameBn}</td>
+                        <td class="p-3 text-xs">${a.father}</td>
+                        <td class="p-3 text-xs font-bold">${a.className}</td>
+                        <td class="p-3 text-xs">${a.phone}</td>
+                        <td class="p-3 text-xs">
+                            <span class="px-2 py-0.5 rounded-full font-bold ${a.status.includes('অনুমোদিত') ? 'bg-emerald-100 text-emerald-900' : a.status.includes('বাতিল') ? 'bg-red-100 text-red-800' : 'bg-amber-100 text-amber-800'}">
+                                ${a.status}
+                            </span>
+                        </td>
+                        <td class="p-3 text-right space-x-1">
+                            <button onclick="updateAdmissionStatus(${idx}, 'অনুমোদিত (Approved)')" class="px-2.5 py-1 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold">অনুমোদন</button>
+                            <button onclick="updateAdmissionStatus(${idx}, 'বাতিল (Rejected)')" class="px-2.5 py-1 rounded-lg bg-red-600 hover:bg-red-700 text-white text-xs font-bold">বাতিল</button>
+                        </td>
+                    </tr>
+                `).join('');
+            }
+
+            // Render Admin Teachers List
+            document.getElementById('admin-teachers-list').innerHTML = appData.teachers.map((t, idx) => `
+                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-3">
+                    <div>
+                        <h4 class="font-bold text-sm text-emerald-950">${t.name}</h4>
+                        <p class="text-xs text-slate-600">${t.designation} • ${t.phone}</p>
+                    </div>
+                    <button onclick="deleteTeacher(${idx})" class="px-2.5 py-1.5 rounded-lg bg-red-50 text-red-600 hover:bg-red-100 text-xs font-bold">
+                        <i class="fa-solid fa-trash"></i>
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        function handleAdminAddNotice(e) {
+            e.preventDefault();
+            appData.notices.unshift({
+                id: Date.now(),
+                title: document.getElementById('adm-notice-title').value.trim(),
+                category: document.getElementById('adm-notice-cat').value,
+                date: document.getElementById('adm-notice-date').value.trim(),
+                body: document.getElementById('adm-notice-body').value.trim()
+            });
+            saveData();
+            e.target.reset();
+            showToast('নতুন নোটিশ সফলভাবে প্রকাশিত হয়েছে!');
+        }
+
+        function deleteNotice(id) {
+            appData.notices = appData.notices.filter(n => n.id !== id);
+            saveData();
+            showToast('নোটিশটি মুছে ফেলা হয়েছে।');
+        }
+
+        function handleAdminAddStudent(e) {
+            e.preventDefault();
+            const id = document.getElementById('new-st-id').value.trim();
+            if (appData.students.some(s => s.id === id)) {
+                showToast('এই ইউজার আইডি ইতিমধ্যে ব্যবহৃত হয়েছে!', 'error');
+                return;
+            }
+            appData.students.push({
+                id: id,
+                pass: document.getElementById('new-st-pass').value.trim(),
+                name: document.getElementById('new-st-name').value.trim(),
+                className: document.getElementById('new-st-class').value.trim(),
+                roll: document.getElementById('new-st-roll').value.trim(),
+                father: document.getElementById('new-st-father').value.trim(),
+                mother: document.getElementById('new-st-mother').value.trim(),
+                phone: document.getElementById('new-st-phone').value.trim(),
+                feeStatus: document.getElementById('new-st-fee').value,
+                address: document.getElementById('new-st-address').value.trim(),
+                bloodGroup: 'O+',
+                attendance: '৯৫%',
+                gpa: '৫.০০ (A+)'
+            });
+            saveData();
+            e.target.reset();
+            showToast('নতুন শিক্ষার্থী সফলভাবে নিবন্ধিত হয়েছে!');
+        }
+
+        function deleteStudent(id) {
+            appData.students = appData.students.filter(s => s.id !== id);
+            saveData();
+            showToast('শিক্ষার্থীর তথ্য মুছে ফেলা হয়েছে।');
+        }
+
+        function updateAdmissionStatus(index, status) {
+            if (appData.admissions[index]) {
+                appData.admissions[index].status = status;
+                saveData();
+                showToast(`আবেদনের অবস্থা "${status}" করা হয়েছে।`);
+            }
+        }
+
+        function handleAdminAddTeacher(e) {
+            e.preventDefault();
+            appData.teachers.push({
+                id: 'T' + Math.floor(105 + Math.random() * 890),
+                pass: '1234',
+                name: document.getElementById('new-t-name').value.trim(),
+                designation: document.getElementById('new-t-designation').value.trim(),
+                qualification: document.getElementById('new-t-qual').value.trim(),
+                phone: document.getElementById('new-t-phone').value.trim()
+            });
+            saveData();
+            e.target.reset();
+            showToast('নতুন শিক্ষক যুক্ত করা হয়েছে!');
+        }
+
+        function deleteTeacher(index) {
+            appData.teachers.splice(index, 1);
+            saveData();
+            showToast('শিক্ষকের তথ্য মুছে ফেলা হয়েছে।');
+        }
+
+        function handleAdminUpdateSettings(e) {
+            e.preventDefault();
+            appData.settings = {
+                name: document.getElementById('set-inst-name').value.trim(),
+                address: document.getElementById('set-inst-address').value.trim(),
+                principalPhone: document.getElementById('set-inst-principal').value.trim(),
+                officePhone: document.getElementById('set-inst-office').value.trim(),
+                headline: document.getElementById('set-inst-headline').value.trim()
+            };
+            saveData();
+            showToast('প্রতিষ্ঠানের তথ্য সফলভাবে আপডেট হয়েছে!');
+        }
+
+        function resetDemoData() {
+            appData = JSON.parse(JSON.stringify(defaultData));
+            saveData();
+            showToast('সকল তথ্য ডিফল্ট অবস্থায় রিসেট করা হয়েছে!');
+        }
+
+        // Initialize UI on Load
+        document.addEventListener('DOMContentLoaded', () => {
+            refreshAllUI();
+        });
+    </script>
+</body>
+</html>
